@@ -8,3 +8,7 @@ print(f"\n{states_of_america}")
 # add new item at the end of list
 states_of_america.append("Phnom Penh")
 print(f"\n{states_of_america}")
+
+# adding many item in one function
+states_of_america.extend(["Koh Pich", "Toul Ek","Kampong Chham"])
+print(f"\n{states_of_america}")
