@@ -15,3 +15,7 @@ print(random_number_0_to_1)
 # print the floating point number between 1 to 10 
 random_number_1_to_10 = random.random() * 10
 print(random_number_1_to_10)
+
+# print the float point number same as above 
+random_number_1_to_10 = random.uniform(1,10)
+print(random_number_1_to_10)
