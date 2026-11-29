@@ -9,4 +9,5 @@ print(random_integer)
 print(practice_02.my_favorite_number)
 
 # print the the number between 0 to 1
-print(random.random())
+random_number_0_to_1 = random.random()
+print(random_number_0_to_1)
