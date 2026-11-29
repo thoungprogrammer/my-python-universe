@@ -1,1 +1,1 @@
-my_favourite_number = 3.1415
+my_favorite_number = 3.1415
