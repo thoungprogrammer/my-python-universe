@@ -31,4 +31,4 @@ for number in range(number_numbers):
 
 # store the hold password include letter, symbol and number and print the result.
 full_password = f"{all_letters}{all_symbols}{all_numbers}"
-print(f"\nFinal Password: {full_password}")
+print(f"\nYour password: {full_password}")
