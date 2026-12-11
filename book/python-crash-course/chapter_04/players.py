@@ -1,3 +1,3 @@
 # Python slicing
 players = ['charles', 'martina', 'michael', 'florence', 'eli']
-print(players[0:4])
+print(players[2:])
