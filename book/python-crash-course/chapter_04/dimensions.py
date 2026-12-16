@@ -5,3 +5,11 @@ dimensions = (200, 50)
 
 print(dimensions[0])
 print(dimensions[1])
+
+# this is the tuple cause it has comma (,)
+my_tuple = (50,)
+print(type(my_tuple))
+
+# no comma that not a tuple that is integer cause tuple create with comma not parentheses
+my_tuple = (50)
+print(type(my_tuple))
