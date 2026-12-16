@@ -13,3 +13,7 @@ print(type(my_tuple))
 # no comma that not a tuple that is integer cause tuple create with comma not parentheses
 my_tuple = (50)
 print(type(my_tuple))
+
+# loop through tuple
+for dimension in dimensions:
+    print(dimension)
