@@ -17,3 +17,12 @@ print(type(my_tuple))
 # loop through tuple
 for dimension in dimensions:
     print(dimension)
+
+# assign new value represent tuple
+print("\nOriginal dimensions:")
+for dimension in dimensions:
+    print(dimension)
+dimensions = (400, 100)
+print("\nModified dimensions:")
+for dimension in dimensions:
+    print(dimension)
