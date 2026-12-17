@@ -11,3 +11,4 @@ print("8. Blank Lines: Use 2 blank lines between top-level functions and classes
 print("9. Imports: Place imports at the top of the file")
 print("10. Comments: Write clear and meaningful comments.")
 print("11. Naming: Use descriptive and meaningful names.")
+print("12. Consistency: Follow a consistent coding style.")
