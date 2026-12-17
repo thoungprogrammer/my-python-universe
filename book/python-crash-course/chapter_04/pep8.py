@@ -1,3 +1,9 @@
+'''
+@ PEP 8 stands for Python Enhancement Proposal 8. 
+@ It provides guidelines for writing clean, readable, 
+@ and consistent Python code.
+'''
+
 print("PEP 8 - Python Style Guide")
 
 print("\n")
