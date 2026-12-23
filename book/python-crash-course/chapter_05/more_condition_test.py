@@ -24,3 +24,13 @@ if name == "thoung" and hobby == "programming":
     print("You are thoung programmer.")
 if name == "thoung" or hobby == "programming":
     print("YOu are thoung programmer too.")
+
+# Test whether item is in a list
+favourite_foods = ['chicken soup', 'fry rice', 'pizza', 'korko', 'rice soup']
+
+if 'korko' in favourite_foods:
+    print("The list contain my favorite food.")
+
+if 'hamburger' not in favourite_foods:
+    print("Finally I don't need to eat hamburger again.")
+    
