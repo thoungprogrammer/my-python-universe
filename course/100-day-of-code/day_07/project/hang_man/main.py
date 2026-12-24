@@ -7,3 +7,8 @@ print(chosen_word)
 # TODO-2 - Ask the user a guess a letter and assign their answer to a variable called guess. Make guess lowercase.
 guess = input("Guess a letter: ").lower()
 # TODO-3 - Check if the letter the user guessed (guess) is one of the letters in the chosen_word. Print "Right" if it is, "Wrong" if it's not.
+for word in chosen_word:
+    if word in guess:
+        print("Right")
+    else:
+        print("wrong")
