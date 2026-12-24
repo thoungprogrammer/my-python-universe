@@ -1,12 +1,17 @@
 import random
 word_list = ['aardvark', 'baboon', 'camel']
 
-# TODO-1 - Randomly choose a word from the worl_list and assign it to a variable called chosen_word. Then print it.
+# Randomly choose a word from the worl_list and assign it to a variable called chosen_word. 
+# Then print it.
 chosen_word = random.choice(word_list)
 print(chosen_word)
-# TODO-2 - Ask the user a guess a letter and assign their answer to a variable called guess. Make guess lowercase.
+
+# Ask the user a guess a letter and assign their answer to a variable called guess. 
+# Make guess lowercase.
 guess = input("Guess a letter: ").lower()
-# TODO-3 - Check if the letter the user guessed (guess) is one of the letters in the chosen_word. Print "Right" if it is, "Wrong" if it's not.
+
+# Check if the letter the user guessed (guess) is one of the letters in the chosen_word. 
+# Print "Right" if it is, "Wrong" if it's not.
 for word in chosen_word:
     if word in guess:
         print("Right")
